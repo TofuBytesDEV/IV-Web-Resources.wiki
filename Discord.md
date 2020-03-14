@@ -1,6 +1,6 @@
-### Spotify's cataloging service for monitoring and publishing podcasts to their platform.
+### A voice and chat platform designed for gaming and community building.
 
-[Spotify for Podcasters Website](https://podcasters.spotify.com/)
+[Discord Website](https://discordapp.com/)
 
 ## Pros
 * 
