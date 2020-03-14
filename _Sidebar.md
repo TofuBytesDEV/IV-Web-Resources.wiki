@@ -3,7 +3,7 @@
 
 [GroupMe](https://github.com/TofuBytesDEV/IV-Web-Resources/wiki/GroupMe)
 
-[Slack](https://github.com/TofuBytesDEV/IV-Web-Resources/wiki/)
+[Slack](https://github.com/TofuBytesDEV/IV-Web-Resources/wiki/slack)
 
 [Discord](https://github.com/TofuBytesDEV/IV-Web-Resources/wiki/Discord)
 
