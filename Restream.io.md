@@ -1,4 +1,4 @@
-### Tool to live stream on multiple platforms such as Twitch.tv and YouTube Live through a broadcasting source.
+### Tool to live stream on multiple platforms such as Twitch.tv and YouTube Live through any broadcasting software.
 
 [Restream.io Website](https://restream.io)
 
