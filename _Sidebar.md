@@ -25,3 +25,6 @@
 [Buzzsprout](https://github.com/TofuBytesDEV/IV-Web-Resources/wiki/Buzzsprout)
 
 [Spotify for Podcasters](https://github.com/TofuBytesDEV/IV-Web-Resources/wiki/Spotify-for-Podcasters)
+
+#### Social Media
+[SparkAR](https://github.com/TofuBytesDEV/IV-Web-Resources/wiki/SparkAR)
