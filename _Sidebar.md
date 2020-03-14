@@ -19,5 +19,9 @@
 #### Website Building
 
 #### Presentations
+[Faithlife Proclaim](https://github.com/TofuBytesDEV/IV-Web-Resources/wiki/Faithlife-Proclaim)
 
 #### Podcasting
+[Buzzsprout](https://github.com/TofuBytesDEV/IV-Web-Resources/wiki/Buzzsprout)
+
+[Spotify for Podcasters](https://github.com/TofuBytesDEV/IV-Web-Resources/wiki/Spotify-for-Podcasters)
