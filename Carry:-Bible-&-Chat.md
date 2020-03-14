@@ -1,4 +1,3 @@
-# Carry: Bible & Chat
 ### An app for marking up the bible in group chats and talking about it.
 
 [Carry on iOS](https://apps.apple.com/us/app/carry-bible-chat/id1479494693)
