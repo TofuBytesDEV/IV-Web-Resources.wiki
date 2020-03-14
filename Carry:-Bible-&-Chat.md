@@ -17,3 +17,6 @@ The Carry Bible app is one that I am impressed with although it is simple. You c
 * As like any discussion, it could be difficult to navigate without voice calls outside of the chat.
 * Some might be opposed to having to install _another_ app
 * Usable, but still in development
+
+## Uses
+* Small Groups or GIGs
