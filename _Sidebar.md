@@ -5,6 +5,4 @@
 
 #### Website Building
 
-#### Worship 
-
-#### Large Group
+#### Presentations
